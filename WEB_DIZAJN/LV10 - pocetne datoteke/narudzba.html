@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Narudžba majice</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <h1>Narudžba majice za izlet</h1>
+    <p>Tehnička škola Slavonski Brod</p>
+  </header>
+
+  <main class="omotac">
+
+    <form class="obrazac" action="primljeno.html" method="get">
+
+      <p class="polje">
+        <label for="ime">Ime i prezime</label>
+        <input type="text" id="ime" name="ime"
+               required maxlength="40">
+      </p>
+
+      <p class="polje">
+        <label for="velicina">Veličina majice</label>
+        <select id="velicina" name="velicina" required>
+          <option value="" disabled selected>
+            -- odaberi veličinu --
+          </option>
+          <option value="S">S</option>
+          <option value="M">M</option>
+          <option value="L">L</option>
+          <option value="XL">XL</option>
+        </select>
+      </p>
+
+      <p class="polje">
+        <label for="boja">Boja majice</label>
+        <select id="boja" name="boja" required>
+
+          <option value="" disabled selected>
+            -- odaberi boju --
+          </option>
+
+          <optgroup label="Svijetle boje">
+            <option value="bijela">Bijela</option>
+            <option value="zuta">Žuta</option>
+            <option value="svijetloplava">Svijetloplava</option>
+          </optgroup>
+
+          <optgroup label="Tamne boje">
+            <option value="crna">Crna</option>
+            <option value="plava">Plava</option>
+            <option value="crvena">Crvena</option>
+          </optgroup>
+
+        </select>
+      </p>
+
+      <p class="polje">
+        <label for="tisak">Dodatni tisak (moguće više odgovora)</label>
+
+        <select id="tisak" name="tisak" multiple size="4">
+          <option value="logo">Logo škole</option>
+          <option value="ime">Ime učenika</option>
+          <option value="razred">Oznaka razreda</option>
+          <option value="izlet">Naziv izleta</option>
+        </select>
+      </p>
+
+      <p class="polje">
+        <button type="submit">Pošalji narudžbu</button>
+      </p>
+
+    </form>
+
+  </main>
+
+</body>
+</html>
