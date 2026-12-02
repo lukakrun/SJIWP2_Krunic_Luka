@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prijava na izlet</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <h1>Prijava na stru&ccaron;ni izlet</h1>
+    <p>Tehni&ccaron;ka &scaron;kola Slavonski Brod</p>
+  </header>
+
+  <main class="omotac">
+
+    <form class="obrazac" action="primljeno.html" method="get">
+
+      <p class="polje">
+        <label for="ime">Ime i prezime</label>
+        <input type="text" id="polje-ime" name="ime" required>
+      </p>
+
+      <p class="polje">
+        <label for="eposta">E-po&scaron;ta</label>
+        <input type="email" id="eposta" name="eposta" required>
+      </p>
+
+      <p class="izbor">
+        <input type="checkbox" id="vege" name="vege" value="da">
+        Vegetarijanski obrok
+      </p>
+
+      <fieldset class="grupa">
+        <p class="naslov-grupe">Veli&ccaron;ina majice</p>
+        <p class="izbor">
+          <input type="radio" id="majica-s" name="majica" value="S">
+          S
+        </p>
+        <p class="izbor">
+          <input type="radio" id="majica-m" name="majica" value="M">
+          M
+        </p>
+      </fieldset>
+
+      <p class="polje">
+        <button type="submit">Po&scaron;alji prijavu</button>
+      </p>
+
+    </form>
+
+  </main>
+
+</body>
+</html>
