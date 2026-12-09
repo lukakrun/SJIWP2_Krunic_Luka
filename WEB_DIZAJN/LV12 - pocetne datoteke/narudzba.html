@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Narudžba majice</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <h1>Narudžba majice</h1>
+    <p>Tehnička škola Slavonski Brod</p>
+  </header>
+
+  <main class="omotac">
+
+    <form class="obrazac" action="primljeno.html" method="get">
+
+      <p class="polje">
+        <label for="ime">Ime i prezime</label>
+        <input type="text" id="ime" name="ime" required maxlength="40">
+      </p>
+
+      <p class="polje">
+        <label for="kolicina">Količina</label>
+        <input type="number" id="kolicina" name="kolicina" min="1" max="20" value="1" required>
+      </p>
+
+      <p class="polje">
+        <button type="button">Izračunaj ukupno</button>
+      </p>
+
+      <p class="polje">
+        
+        <button type="submit" name="akcija" value="narudzba">Pošalji narudžbu</button>
+        <button type="submit" name="akcija" value="nacrt" class="sekundarni">Spremi nacrt</button>
+      </p>
+
+      <p class="polje">
+        <button type="reset" class="sekundarni">Vrati početne vrijednosti</button>
+      </p>
+
+    </form>
+
+  </main>
+
+</body>
+</html>

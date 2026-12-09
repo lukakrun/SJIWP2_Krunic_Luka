@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podaci su primljeni</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <main class="polje">
+    <h1>Podaci su poslani</h1>
+    <p>Pregled podataka poslanih obrascem:</p>
+    <dl id="podaci"></dl>
+    <p><a href="prijava.html">Povratak na obrazac prijave</a></p>
+    <p><a href="narudzba.html">Otvori obrazac za narudžbu majice</a></p>
+  </main>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const prikaz = document.getElementById("podaci");
+    if ([...params].length === 0) {
+      prikaz.textContent = "Nema poslanih podataka.";
+    } else {
+      for (const [naziv, vrijednost] of params.entries()) {
+        const dt = document.createElement("dt");
+        const dd = document.createElement("dd");
+        dt.textContent = naziv;
+        dd.textContent = vrijednost;
+        prikaz.append(dt, dd);
+      }
+    }
+  </script>
+</body>
+</html>

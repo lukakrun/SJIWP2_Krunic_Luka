@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prijava na izlet</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <main class="polje">
+    <h1>Prijava na školski izlet</h1>
+    <form action="primljeno.html" method="get">
+      <label for="ime">Ime i prezime</label>
+      <input type="text" id="ime" name="ime" required>
+
+      <label for="eposta">E-pošta</label>
+      <input type="email" id="eposta" name="eposta" required>
+
+      <label for="izlet">Odaberite izlet</label>
+      <select id="izlet" name="izlet">
+        <option value="Zagreb">Zagreb – 25 €</option>
+        <option value="Osijek">Osijek – 18 €</option>
+        <option value="Vukovar">Vukovar – 15 €</option>
+      </select>
+
+      <div class="gumbi">
+        <button type="button" id="izracunaj">Izračunaj cijenu</button>
+        <button type="submit" name="akcija" value="prijava">Pošalji prijavu</button>
+      </div>
+      <p id="rezultat" aria-live="polite"></p>
+      <button type="reset">Isprazni obrazac</button>
+    </form>
+  </main>
+
+  <script>
+    const cijene = { Zagreb: 25, Osijek: 18, Vukovar: 15 };
+    document.getElementById("izracunaj").addEventListener("click", () => {
+      const odabir = document.getElementById("izlet").value;
+      document.getElementById("rezultat").textContent =
+        `Cijena izleta u ${odabir} iznosi ${cijene[odabir]} €.`;
+    });
+  </script>
+</body>
+</html>
