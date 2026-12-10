@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ZADATAK 4 - DIGITALNI TERMOSTAT
+     Datoteka: index.html  (mapa: 4_termostat)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digitalni termostat</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>🌡️ Digitalni termostat</h1>
+
+    <!-- Prikaz stanja termostata (tekst iz metode prikaziStanje()) -->
+    <div id="zaslon" class="zaslon iskljucen">
+      <p id="stanje"></p>
+    </div>
+
+    <!-- Poruka upozorenja / grijanja -->
+    <p id="poruka" class="poruka"></p>
+
+    <!-- Gumbi povezani s metodama objekta -->
+    <div class="gumbi">
+      <button id="gumbUkljuci" class="gumb">Uključi</button>
+      <button id="gumbIskljuci" class="gumb">Isključi</button>
+      <button id="gumbPovecaj" class="gumb">+ 1 °C</button>
+      <button id="gumbSmanji" class="gumb">− 1 °C</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

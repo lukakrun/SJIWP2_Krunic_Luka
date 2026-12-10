@@ -1,0 +1,60 @@
+/* ============================================================
+   ZADATAK 5 - style.css
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 30px 10px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f1f5f9;
+  color: #222;
+}
+
+.okvir {
+  width: 700px;
+  max-width: 100%;
+  text-align: center;
+}
+
+.popis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+/* --- Kartica uređaja --- */
+.uredaj {
+  padding: 18px;
+  background: #fff;
+  border-left: 8px solid #16a34a;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+.uredaj.neispravan { border-left-color: #dc2626; background: #fef2f2; }
+
+.uredaj p { margin: 6px 0; }
+
+.status { font-weight: bold; color: #16a34a; }
+.neispravan .status { color: #dc2626; }
+
+.gumb {
+  margin-top: 8px;
+  padding: 10px 16px;
+  font-size: 15px;
+  color: #fff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb:hover { background: #2563eb; }
+
+.gumb.filter { background: #7c3aed; font-size: 16px; }
+.gumb.filter:hover { background: #6d28d9; }
+.gumb.filter.aktivan { background: #dc2626; }

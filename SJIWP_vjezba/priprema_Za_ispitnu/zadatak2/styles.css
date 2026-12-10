@@ -1,0 +1,79 @@
+/* ============================================================
+   ZADATAK 3 - style.css
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3efe6;
+  color: #222;
+}
+
+.okvir {
+  width: 560px;
+  max-width: 95%;
+  padding: 30px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  color: #555;
+  font-weight: bold;
+}
+
+.vrijeme.upozorenje { color: #dc2626; }  /* zadnje 3 sekunde */
+
+.odgovori {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.odgovor {
+  padding: 14px;
+  font-size: 17px;
+  background: #e5e7eb;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.odgovor:hover:not(:disabled) { background: #d1d5db; }
+.odgovor:disabled { cursor: default; }
+
+/* Klase koje se dodaju nakon odgovora */
+.odgovor.tocno  { background: #bbf7d0; border-color: #16a34a; }
+.odgovor.netocno { background: #fecaca; border-color: #dc2626; }
+
+.poruka {
+  min-height: 26px;
+  font-size: 18px;
+  font-weight: bold;
+}
+.poruka.tocno  { color: #16a34a; }
+.poruka.netocno { color: #dc2626; }
+
+.rezultat { font-size: 24px; font-weight: bold; }
+
+.gumb {
+  padding: 12px 28px;
+  font-size: 18px;
+  color: #fff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb:hover { background: #2563eb; }
+
+.skriveno { display: none; }

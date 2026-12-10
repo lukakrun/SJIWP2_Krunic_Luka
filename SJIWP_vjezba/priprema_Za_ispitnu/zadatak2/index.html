@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ZADATAK 3 - KVIZ S VREMENSKIM OGRANIČENJEM
+     Datoteka: index.html  (mapa: 3_kviz)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kviz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>🧠 Kviz</h1>
+
+    <!-- KVIZ: vidljiv tijekom igre -->
+    <section id="kviz">
+      <div class="info">
+        <span id="brojPitanja">Pitanje 1 / 5</span>
+        <!-- DODATNI IZAZOV: odbrojavanje od 10 sekundi -->
+        <span id="vrijeme" class="vrijeme">Preostalo: 10 s</span>
+      </div>
+
+      <h2 id="pitanje"></h2>
+
+      <!-- Gumbi s odgovorima se dodaju iz JavaScripta -->
+      <div id="odgovori" class="odgovori"></div>
+
+      <!-- Poruka: točno / netočno -->
+      <p id="poruka" class="poruka"></p>
+    </section>
+
+    <!-- REZULTAT: vidljiv na kraju igre -->
+    <section id="rezultat" class="skriveno">
+      <h2>Kraj kviza!</h2>
+      <p id="rezultatTekst" class="rezultat"></p>
+      <button id="gumbNovaIgra" class="gumb">Nova igra</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

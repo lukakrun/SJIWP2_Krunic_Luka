@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ZADATAK 10 - POGODI BROJ
+     Datoteka: index.html  (mapa: 10_pogodi_broj)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pogodi broj</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>🎯 Pogodi broj</h1>
+    <p>Zamislio sam broj od 1 do 100. Imaš <strong>7</strong> pokušaja!</p>
+
+    <div class="unos">
+      <input type="number" id="unosBroja" min="1" max="100" placeholder="Tvoj broj">
+      <button id="gumbProvjeri" class="gumb">Provjeri</button>
+    </div>
+
+    <!-- Poruka: previsoko / preniski / pogodak -->
+    <p id="poruka" class="poruka"></p>
+
+    <!-- Poruka greške (nestaje nakon 2 s) -->
+    <p id="greska" class="greska"></p>
+
+    <p>Preostalo pokušaja: <strong id="preostalo">7</strong></p>
+    <p>Dosadašnji pokušaji: <span id="pokusaji" class="pokusaji">-</span></p>
+
+    <button id="gumbNova" class="gumb sivi">Nova igra</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

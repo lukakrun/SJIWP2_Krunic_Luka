@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ZADATAK 8 - POPIS ZADATAKA (TO-DO)
+     Datoteka: index.html  (mapa: 8_popis_zadataka)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popis zadataka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>📝 Popis zadataka</h1>
+
+    <!-- Unos novog zadatka -->
+    <div class="unos">
+      <input type="text" id="unosZadatka" placeholder="Upiši novi zadatak i pritisni Enter">
+      <button id="gumbDodaj" class="gumb">Dodaj</button>
+    </div>
+
+    <!-- Poruka greške (nestaje nakon 2 s) -->
+    <p id="poruka" class="poruka"></p>
+
+    <!-- DODATNI IZAZOV: filtri -->
+    <div class="filtri">
+      <button class="filter aktivan" data-filter="svi">Svi</button>
+      <button class="filter" data-filter="aktivni">Aktivni</button>
+      <button class="filter" data-filter="zavrseni">Završeni</button>
+    </div>
+
+    <ul id="popis" class="popis"></ul>
+
+    <!-- Brojač preostalih zadataka -->
+    <p id="brojac" class="brojac"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

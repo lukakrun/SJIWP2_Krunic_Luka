@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ZADATAK 6 - MINI IGRA (UPRAVLJANJE LIKOM TIPKOVNICOM)
+     Datoteka: index.html  (mapa: 6_mini_igra)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini igra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>🎮 Mini igra</h1>
+    <p>Pomiči kvadrat strelicama ili tipkama W, A, S, D. Dođi do zelenog cilja!</p>
+
+    <!-- Prostor (arena) u kojem se igrač kreće -->
+    <div id="arena" class="arena">
+      <!-- DODATNI IZAZOV: cilj -->
+      <div id="cilj" class="cilj"></div>
+      <!-- Igrač -->
+      <div id="igrac" class="igrac"></div>
+    </div>
+
+    <p id="poruka" class="poruka"></p>
+
+    <!-- ZAHTJEV 6: gumb Reset -->
+    <button id="gumbReset" class="gumb">Reset</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

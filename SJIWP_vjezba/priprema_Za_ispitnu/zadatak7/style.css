@@ -1,0 +1,85 @@
+/* ============================================================
+   ZADATAK 8 - style.css
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 30px 10px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fef3c7;
+  color: #222;
+}
+
+.okvir {
+  width: 520px;
+  max-width: 100%;
+  height: fit-content;
+  padding: 25px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.unos { display: flex; gap: 8px; }
+.unos input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+}
+.unos input:focus { outline: none; border-color: #3b82f6; }
+
+.gumb {
+  padding: 10px 18px;
+  font-size: 16px;
+  color: #fff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb:hover { background: #2563eb; }
+
+.poruka { min-height: 22px; color: #dc2626; font-weight: bold; }
+
+.filtri { display: flex; gap: 6px; margin-bottom: 10px; }
+.filter {
+  padding: 6px 14px;
+  background: #e5e7eb;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.filter.aktivan { background: #3b82f6; color: #fff; }
+
+.popis { list-style: none; margin: 0; padding: 0; }
+
+.zadatak {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  background: #f3f4f6;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.zadatak:hover { background: #e5e7eb; }
+
+/* Klasa za završen zadatak (classList.toggle) */
+.zadatak.gotov span { text-decoration: line-through; color: #9ca3af; }
+
+.brisi {
+  color: #dc2626;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.brojac { color: #6b7280; }

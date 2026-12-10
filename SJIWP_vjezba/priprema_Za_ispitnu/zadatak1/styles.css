@@ -1,60 +1,62 @@
+/* ============================================================
+   ZADATAK 2 - style.css
+   ============================================================ */
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
   min-height: 100vh;
-  display: grid;
-  place-items: center;
-  font-family: "Segoe UI", Tahoma, sans-serif;
-  background: #1d2733;
-  color: #f2f4f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef1f6;
+  color: #222;
 }
 
-main {
-  width: min(92vw, 560px);
+.okvir {
+  width: 480px;
+  max-width: 95%;
+  padding: 30px;
   text-align: center;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
 }
 
-h1 { margin: 0 0 .5rem; font-size: 2rem; }
-#uputa { margin: 0 0 1.5rem; color: #b8c2cf; line-height: 1.5; }
+.gumb {
+  padding: 12px 28px;
+  font-size: 18px;
+  color: #fff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb:hover:not(:disabled) { background: #2563eb; }
+.gumb:disabled { background: #9ca3af; cursor: not-allowed; }
 
-#pravokutnik {
-  height: 280px;
+/* --- Pravokutnik i njegova stanja (mijenjaju se pomoću classList) --- */
+.pravokutnik {
+  height: 180px;
+  margin: 25px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  background: #6b7280;      /* početno stanje: sivo */
   border-radius: 12px;
-  display: grid;
-  place-items: center;
-  font-size: 1.8rem;
-  font-weight: 600;
   cursor: pointer;
   user-select: none;
-  transition: background-color .15s;
-  outline-offset: 4px;
 }
 
-.stanje-mirovanje { background: #3a4756; }
-.stanje-cekanje   { background: #c0392b; }
-.stanje-spremno   { background: #27ae60; }
-.stanje-prerano   { background: #d68910; }
-.stanje-rezultat  { background: #2e86c1; }
+.pravokutnik.ceka  { background: #ef4444; }  /* crveno - čekaj */
+.pravokutnik.spremno { background: #22c55e; } /* zeleno - klikni! */
 
-.gumbi { margin-top: 1.5rem; }
-
-button {
-  font: inherit;
-  font-weight: 600;
-  padding: .75rem 1.75rem;
-  border: 0;
-  border-radius: 8px;
-  background: #f2f4f7;
-  color: #1d2733;
-  cursor: pointer;
-}
-button:hover:not(:disabled) { background: #fff; }
-button:disabled { opacity: .45; cursor: not-allowed; }
-button:focus-visible, #pravokutnik:focus-visible { outline: 3px solid #f2f4f7; }
-
-#najbolje { margin-top: 1.25rem; color: #b8c2cf; min-height: 1.5em; }
-
-@media (prefers-reduced-motion: reduce) {
-  #pravokutnik { transition: none; }
+.poruka {
+  min-height: 28px;
+  font-size: 20px;
+  font-weight: bold;
 }

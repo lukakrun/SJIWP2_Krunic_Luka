@@ -1,0 +1,58 @@
+/* ============================================================
+   ZADATAK 10 - style.css
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ede9fe;
+  color: #222;
+}
+
+.okvir {
+  width: 440px;
+  max-width: 95%;
+  padding: 30px;
+  text-align: center;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.unos { display: flex; gap: 8px; margin: 15px 0; }
+.unos input {
+  flex: 1;
+  padding: 12px;
+  font-size: 18px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.gumb {
+  padding: 10px 20px;
+  font-size: 17px;
+  color: #fff;
+  background: #7c3aed;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb.sivi { background: #6b7280; margin-top: 10px; }
+.gumb:hover:not(:disabled) { filter: brightness(1.15); }
+.gumb:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* Boje poruke (mijenjaju se pomoću classList) */
+.poruka { min-height: 30px; font-size: 20px; font-weight: bold; }
+.poruka.vruce   { color: #dc2626; }
+.poruka.toplo   { color: #ea580c; }
+.poruka.hladno  { color: #2563eb; }
+.poruka.pobjeda { color: #16a34a; }
+.poruka.poraz   { color: #7f1d1d; }
+
+.greska { min-height: 20px; color: #dc2626; }
+.pokusaji { font-weight: bold; }

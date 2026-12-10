@@ -1,63 +1,90 @@
+// ============================================================
+// ZADATAK 2 - REAKCIJA NA BOJU
+// Datoteka: script.js  (mapa: 2_reakcija_na_boju)
+// ============================================================
+
+// ---------- 1) DOHVAT DOM ELEMENATA ----------
+const gumbPokreni = document.getElementById("gumbPokreni");
 const pravokutnik = document.getElementById("pravokutnik");
 const poruka = document.getElementById("poruka");
-const gumb = document.getElementById("pokreni");
-const najbolje = document.getElementById("najbolje");
+const prikazNajboljeg = document.getElementById("najbolje");
 
-let timeoutId = null;   // id odgođenog početka (setTimeout)
-let vrijemePocetka = 0; // Date.now() u trenutku promjene boje
-let stanje = "mirovanje"; // mirovanje | cekanje | spremno
-let najboljeVrijeme = null;
+// ---------- 2) STANJE IGRE ----------
+let testUTijeku = false;     // je li test pokrenut (sprječava istodobno pokretanje više testova)
+let bojaPromijenjena = false; // je li se pravokutnik već promijenio
+let vrijemePocetka = 0;      // Date.now() u trenutku promjene boje
+let timeoutId = null;        // id setTimeout-a (da ga možemo prekinuti)
+let najboljeVrijeme = null;  // DODATNI IZAZOV: najkraće vrijeme
 
-function postaviStanje(novo, tekst, klasa) {
-  stanje = novo;
-  poruka.textContent = tekst;
-  pravokutnik.className = klasa;
+// ---------- 3) FUNKCIJE ----------
+
+// Pokreće test: čeka nasumično 2-5 sekundi pa mijenja boju
+function pokreniTest() {
+  // Spriječi istodobno pokretanje više testova
+  if (testUTijeku) return;
+
+  testUTijeku = true;
+  bojaPromijenjena = false;
+  gumbPokreni.disabled = true;
+  poruka.textContent = "";
+
+  pravokutnik.className = "pravokutnik ceka";
+  pravokutnik.textContent = "Čekaj…";
+
+  // Nasumično vrijeme između 2000 i 5000 ms
+  const cekanje = 2000 + Math.random() * 3000;
+
+  // Odgođeni početak (setTimeout)
+  timeoutId = setTimeout(promijeniBoju, cekanje);
 }
 
-function pokreni() {
- 
-  if (stanje !== "mirovanje") return;
+// Poziva se nakon isteka čekanja: mijenja boju i pokreće mjerenje
+function promijeniBoju() {
+  bojaPromijenjena = true;
+  vrijemePocetka = Date.now();
 
-  postaviStanje("cekanje", "Čekaj promjenu boje...", "stanje-cekanje");
-  gumb.disabled = true;
-
-  const odgoda = 2000 + Math.random() * 3000;
-  timeoutId = setTimeout(() => {
-    timeoutId = null;
-    postaviStanje("spremno", "KLIKNI!", "stanje-spremno");
-    vrijemePocetka = Date.now();
-  }, odgoda);
+  pravokutnik.classList.remove("ceka");
+  pravokutnik.classList.add("spremno");
+  pravokutnik.textContent = "KLIKNI!";
 }
 
-function zavrsi() {
-  stanje = "mirovanje";
-  gumb.disabled = false;
-  gumb.textContent = "Pokreni ponovno";
-}
+// Obrada klika na pravokutnik
+function obradiKlik() {
+  // Test nije pokrenut -> ništa se ne događa
+  if (!testUTijeku) return;
 
-function kliknutPravokutnik() {
-  if (stanje === "cekanje") {
-    // Klik prije promjene boje: poništi odgodu
-    clearTimeout(timeoutId);
-    timeoutId = null;
-    postaviStanje("mirovanje", "Prerano!", "stanje-prerano");
-    zavrsi();
-  } else if (stanje === "spremno") {
-    const reakcija = Date.now() - vrijemePocetka;
-    postaviStanje("mirovanje", `${reakcija} ms`, "stanje-rezultat");
-    if (najboljeVrijeme === null || reakcija < najboljeVrijeme) {
-      najboljeVrijeme = reakcija;
-    }
-    najbolje.textContent = `Najbolje vrijeme: ${najboljeVrijeme} ms`;
-    zavrsi();
+  // ZAHTJEV 1: klik prije promjene boje
+  if (!bojaPromijenjena) {
+    clearTimeout(timeoutId); // prekini čekanje
+    poruka.textContent = "Prerano!";
+    zavrsiTest();
+    return;
   }
+
+  // ZAHTJEVI 2 i 3: mjerenje i prikaz vremena reakcije
+  const reakcija = Date.now() - vrijemePocetka;
+  poruka.textContent = `Vrijeme reakcije: ${reakcija} ms`;
+
+  // DODATNI IZAZOV: najbolje vrijeme
+  if (najboljeVrijeme === null || reakcija < najboljeVrijeme) {
+    najboljeVrijeme = reakcija;
+    prikazNajboljeg.textContent = najboljeVrijeme + " ms";
+  }
+
+  zavrsiTest();
 }
 
-gumb.addEventListener("click", pokreni);
-pravokutnik.addEventListener("click", kliknutPravokutnik);
-pravokutnik.addEventListener("keydown", (e) => {
-  if (e.key === "Enter" || e.key === " ") {
-    e.preventDefault();
-    kliknutPravokutnik();
-  }
-});
+// Vraća igru u početno stanje i omogućuje ponovno pokretanje (zahtjev 4)
+function zavrsiTest() {
+  testUTijeku = false;
+  bojaPromijenjena = false;
+  gumbPokreni.disabled = false;
+  gumbPokreni.textContent = "Pokreni ponovno";
+
+  pravokutnik.className = "pravokutnik";
+  pravokutnik.textContent = "Klikni „Pokreni ponovno“";
+}
+
+// ---------- 4) DOGAĐAJI ----------
+gumbPokreni.addEventListener("click", pokreniTest);
+pravokutnik.addEventListener("click", obradiKlik);

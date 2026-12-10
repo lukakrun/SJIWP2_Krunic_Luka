@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ZADATAK 9 - BANKOVNI RAČUN (KONSTRUKTOR)
+     Datoteka: index.html  (mapa: 9_bankovni_racun)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bankovni račun</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>🏦 Bankovni račun</h1>
+
+    <div class="stanje">
+      <p id="vlasnik"></p>
+      <p class="iznos" id="stanje"></p>
+    </div>
+
+    <div class="unos">
+      <input type="number" id="iznos" placeholder="Iznos (€)" min="0" step="0.01">
+    </div>
+
+    <div class="gumbi">
+      <button id="gumbUplati" class="gumb zeleni">Uplati</button>
+      <button id="gumbIsplati" class="gumb crveni">Isplati</button>
+      <!-- DODATNI IZAZOV -->
+      <button id="gumbKamata" class="gumb">Obračunaj kamatu 2 %</button>
+    </div>
+
+    <p id="poruka" class="poruka"></p>
+
+    <h2>Povijest transakcija</h2>
+    <ul id="povijest" class="povijest"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

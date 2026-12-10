@@ -1,0 +1,62 @@
+/* ============================================================
+   ZADATAK 9 - style.css
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 30px 10px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ecfdf5;
+  color: #222;
+}
+
+.okvir {
+  width: 480px;
+  max-width: 100%;
+  height: fit-content;
+  padding: 25px;
+  text-align: center;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.stanje { background: #064e3b; color: #fff; padding: 15px; border-radius: 10px; }
+.stanje p { margin: 4px 0; }
+.iznos { font-size: 34px; font-weight: bold; }
+
+.unos input {
+  width: 100%;
+  margin: 18px 0 10px;
+  padding: 12px;
+  font-size: 18px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.gumbi { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.gumb {
+  padding: 10px 16px;
+  font-size: 16px;
+  color: #fff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb.zeleni { background: #16a34a; }
+.gumb.crveni { background: #dc2626; }
+.gumb:hover { filter: brightness(1.15); }
+
+.poruka { min-height: 24px; font-weight: bold; }
+.poruka.uspjeh { color: #16a34a; }
+.poruka.greska { color: #dc2626; }
+
+.povijest { list-style: none; padding: 0; text-align: left; max-height: 220px; overflow-y: auto; }
+.povijest li { padding: 8px 10px; margin-bottom: 4px; border-radius: 6px; }
+.povijest li.uplata  { background: #dcfce7; }
+.povijest li.isplata { background: #fee2e2; }
