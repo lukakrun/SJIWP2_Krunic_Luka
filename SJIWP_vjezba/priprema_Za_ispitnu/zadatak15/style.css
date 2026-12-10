@@ -1,0 +1,67 @@
+/* ============================================================
+   VJEŽBA 4 - style.css
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #374151;
+  color: #f9fafb;
+}
+
+.okvir {
+  width: 440px;
+  max-width: 95%;
+  padding: 28px;
+  text-align: center;
+  background: #1f2937;
+  border-radius: 14px;
+}
+
+.semafori { display: flex; justify-content: center; gap: 50px; margin: 20px 0; }
+
+.semafor {
+  padding: 14px 20px;
+  background: #111827;
+  border-radius: 14px;
+}
+.semafor h3 { margin: 0 0 10px; font-size: 15px; color: #9ca3af; }
+
+/* Svako svjetlo je ugašeno (tamno) dok nema klasu "upaljeno" */
+.svjetlo {
+  width: 60px;
+  height: 60px;
+  margin: 10px auto;
+  border-radius: 50%;
+  background: #374151;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.svjetlo.crvena.upaljeno  { background: #ef4444; box-shadow: 0 0 22px #ef4444; }
+.svjetlo.zuta.upaljeno    { background: #facc15; box-shadow: 0 0 22px #facc15; }
+.svjetlo.zelena.upaljeno  { background: #22c55e; box-shadow: 0 0 22px #22c55e; }
+
+/* Treperenje (pješačko zeleno pred kraj) - CSS animacija */
+.svjetlo.treperi { animation: trep 0.5s infinite; }
+@keyframes trep {
+  0%, 100% { background: #22c55e; box-shadow: 0 0 22px #22c55e; }
+  50%      { background: #374151; box-shadow: none; }
+}
+
+.poruka { min-height: 28px; font-size: 18px; font-weight: bold; color: #fcd34d; }
+
+.gumb {
+  padding: 12px 24px;
+  font-size: 17px;
+  color: #fff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb:hover:not(:disabled) { background: #2563eb; }
+.gumb:disabled { background: #6b7280; cursor: not-allowed; }

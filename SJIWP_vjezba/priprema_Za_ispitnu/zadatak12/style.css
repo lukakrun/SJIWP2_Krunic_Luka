@@ -1,0 +1,50 @@
+/* ============================================================
+   VJEŽBA 1 - style.css
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 20px 10px;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f4f6;
+  color: #222;
+}
+
+/* Tamni način: klasa se dodaje na body iz JavaScripta */
+body.tamno { background: #111827; color: #f9fafb; }
+
+.okvir { max-width: 620px; margin: 0 auto; text-align: center; }
+
+.kutija {
+  padding: 30px;
+  background: #fff;
+  color: #222;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s;
+}
+
+.red { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+
+.gumb {
+  padding: 9px 16px;
+  font-size: 15px;
+  color: #fff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb:hover { filter: brightness(1.15); }
+.gumb.crveni { background: #dc2626; }
+
+input[type="text"] {
+  padding: 9px;
+  font-size: 15px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.poruka { min-height: 22px; color: #dc2626; font-weight: bold; }

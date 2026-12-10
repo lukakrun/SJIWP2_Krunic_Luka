@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     VJEŽBA 5 (SVE ZAJEDNO) - UHVATI KRTICU
+     Datoteka: index.html  (mapa: 16_krticar)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uhvati krticu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>🐹 Uhvati krticu</h1>
+    <p>Klikni krticu čim se pojavi! Možeš koristiti i tipke 1–9.</p>
+
+    <!-- Podaci o igri -->
+    <div class="info">
+      <span>Bodovi: <strong id="bodovi">0</strong></span>
+      <span>Vrijeme: <strong id="vrijeme">20</strong> s</span>
+      <span>Rekord: <strong id="rekord">0</strong></span>
+    </div>
+
+    <!-- Rupe se izrađuju iz JavaScripta (9 komada) -->
+    <div id="ploca" class="ploca"></div>
+
+    <p id="poruka" class="poruka"></p>
+
+    <button id="gumbStart" class="gumb">Start</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

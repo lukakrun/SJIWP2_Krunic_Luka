@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     VJEŽBA 1 (DOM) - MIJENJANJE BOJA I TEKSTA
+     Datoteka: index.html  (mapa: 12_dom_boje_i_tekst)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM - boje i tekst</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="okvir">
+    <!-- Elementi koje ćemo mijenjati iz JavaScripta -->
+    <div id="kutija" class="kutija">
+      <h1 id="naslov">Dobrodošli</h1>
+      <p id="opis">Ovo je tekst koji ćemo mijenjati pomoću DOM-a.</p>
+    </div>
+
+    <!-- 1) Promjena boje pozadine kutije -->
+    <h2>Boja pozadine</h2>
+    <div class="red">
+      <button class="gumb boja" data-boja="tomato">Crvena</button>
+      <button class="gumb boja" data-boja="royalblue">Plava</button>
+      <button class="gumb boja" data-boja="seagreen">Zelena</button>
+      <button class="gumb boja" data-boja="gold">Žuta</button>
+      <button id="gumbNasumicna" class="gumb">Nasumična</button>
+    </div>
+
+    <!-- 2) Promjena teksta naslova -->
+    <h2>Tekst naslova</h2>
+    <div class="red">
+      <input type="text" id="unosNaslova" placeholder="Novi naslov">
+      <button id="gumbNaslov" class="gumb">Promijeni naslov</button>
+    </div>
+    <p id="poruka" class="poruka"></p>
+
+    <!-- 3) Veličina slova, prikaz/skrivanje, tamni način -->
+    <h2>Ostalo</h2>
+    <div class="red">
+      <button id="gumbPovecaj" class="gumb">A+</button>
+      <button id="gumbSmanji" class="gumb">A−</button>
+      <button id="gumbSakrij" class="gumb">Sakrij opis</button>
+      <button id="gumbTamno" class="gumb">Tamni način</button>
+      <button id="gumbReset" class="gumb crveni">Reset</button>
+    </div>
+
+    <!-- Brojač promjena -->
+    <p>Broj promjena: <strong id="brojac">0</strong></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
