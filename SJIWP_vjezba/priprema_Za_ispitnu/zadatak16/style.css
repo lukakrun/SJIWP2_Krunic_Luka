@@ -1,0 +1,66 @@
+/* ============================================================
+   VJEŽBA 5 - style.css
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #d9f99d;
+  color: #222;
+}
+
+.okvir {
+  width: 440px;
+  max-width: 95%;
+  padding: 24px;
+  text-align: center;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.info { display: flex; justify-content: space-around; font-size: 18px; margin-bottom: 14px; }
+
+/* Ploča 3x3 */
+.ploca {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.rupa {
+  position: relative;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  background: #78350f;
+  border: 5px solid #451a03;
+  border-radius: 50%;
+  cursor: pointer;
+  user-select: none;
+}
+/* Kad rupa ima klasu "krtica", u njoj se pojavi krtica */
+.rupa.krtica::after { content: "🐹"; }
+.rupa.krtica { background: #a16207; }
+/* Kratki bljesak kad je krtica pogođena */
+.rupa.pogodak { background: #22c55e; }
+
+.poruka { min-height: 28px; font-size: 20px; font-weight: bold; color: #16a34a; }
+
+.gumb {
+  padding: 12px 30px;
+  font-size: 18px;
+  color: #fff;
+  background: #16a34a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb:disabled { background: #9ca3af; cursor: not-allowed; }

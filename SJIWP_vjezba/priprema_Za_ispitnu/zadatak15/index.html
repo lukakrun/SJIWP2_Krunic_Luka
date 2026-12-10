@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     VJEŽBA 4 (SEKVENCA) - PJEŠAČKI PRIJELAZ SA SEMAFORIMA
+     Datoteka: index.html  (mapa: 15_sekvenca_prijelaz)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pješački prijelaz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>🚦 Pješački prijelaz</h1>
+
+    <div class="semafori">
+      <!-- Semafor za vozila (3 svjetla) -->
+      <div class="semafor">
+        <h3>Vozila</h3>
+        <div id="vozila-crvena" class="svjetlo crvena"></div>
+        <div id="vozila-zuta" class="svjetlo zuta"></div>
+        <div id="vozila-zelena" class="svjetlo zelena upaljeno"></div>
+      </div>
+
+      <!-- Semafor za pješake (2 svjetla) -->
+      <div class="semafor">
+        <h3>Pješaci</h3>
+        <div id="pjesaci-crvena" class="svjetlo crvena upaljeno"></div>
+        <div id="pjesaci-zelena" class="svjetlo zelena"></div>
+      </div>
+    </div>
+
+    <!-- Tekst koji opisuje trenutni korak sekvence -->
+    <p id="poruka" class="poruka">Vozila imaju zeleno.</p>
+
+    <button id="gumbPrijelaz" class="gumb">Pritisni za prelazak</button>
+
+    <p>Broj prijelaza: <strong id="brojac">0</strong></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

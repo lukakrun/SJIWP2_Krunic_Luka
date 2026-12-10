@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     VJEŽBA 2 (DOM) - REGISTRACIJSKI OBRAZAC
+     Datoteka: index.html  (mapa: 13_dom_obrazac)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM - obrazac</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="kartica" class="kartica">
+    <h1>📋 Registracija</h1>
+
+    <!-- Korisničko ime (najmanje 4 znaka) -->
+    <label for="ime">Korisničko ime</label>
+    <input type="text" id="ime" placeholder="najmanje 4 znaka">
+    <small id="porukaIme" class="malo"></small>
+
+    <!-- E-mail -->
+    <label for="email">E-mail</label>
+    <input type="text" id="email" placeholder="ime@primjer.hr">
+    <small id="porukaEmail" class="malo"></small>
+
+    <!-- Lozinka (najmanje 6 znakova) -->
+    <label for="lozinka">Lozinka</label>
+    <input type="password" id="lozinka" placeholder="najmanje 6 znakova">
+    <small id="porukaLozinka" class="malo"></small>
+
+    <!-- Ponovljena lozinka -->
+    <label for="lozinka2">Ponovi lozinku</label>
+    <input type="password" id="lozinka2" placeholder="ista lozinka">
+    <small id="porukaLozinka2" class="malo"></small>
+
+    <!-- Prikaži lozinku (checkbox) -->
+    <label class="kvacica">
+      <input type="checkbox" id="prikaziLozinku"> Prikaži lozinke
+    </label>
+
+    <button id="gumbRegistriraj" class="gumb">Registriraj se</button>
+    <p id="rezultat" class="rezultat"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

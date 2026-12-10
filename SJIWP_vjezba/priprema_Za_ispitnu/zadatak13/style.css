@@ -1,0 +1,70 @@
+/* ============================================================
+   VJEŽBA 2 - style.css
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #e0e7ff;
+  color: #222;
+}
+
+.kartica {
+  width: 400px;
+  max-width: 100%;
+  padding: 28px;
+  background: #fff;
+  border: 4px solid #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  transition: background 0.3s, border-color 0.3s;
+}
+/* Kartica nakon uspješne registracije */
+.kartica.uspjeh { background: #dcfce7; border-color: #16a34a; }
+
+h1 { text-align: center; margin-top: 0; }
+
+label { display: block; margin-top: 12px; font-weight: bold; }
+
+input[type="text"], input[type="password"] {
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+}
+input:focus { outline: none; }
+
+/* Klase koje JavaScript dodaje poljima */
+input.valjano   { border-color: #16a34a; background: #f0fdf4; }
+input.nevaljano { border-color: #dc2626; background: #fef2f2; }
+
+.malo { display: block; min-height: 18px; margin-top: 3px; font-size: 13px; }
+.malo.valjano   { color: #16a34a; }
+.malo.nevaljano { color: #dc2626; }
+
+.kvacica { font-weight: normal; cursor: pointer; }
+
+.gumb {
+  width: 100%;
+  margin-top: 14px;
+  padding: 12px;
+  font-size: 17px;
+  color: #fff;
+  background: #4f46e5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb:hover { background: #4338ca; }
+
+.rezultat { min-height: 24px; text-align: center; font-weight: bold; }
+.rezultat.uspjeh  { color: #16a34a; }
+.rezultat.greska  { color: #dc2626; }

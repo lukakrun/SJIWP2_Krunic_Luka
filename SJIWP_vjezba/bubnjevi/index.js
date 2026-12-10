@@ -4,16 +4,10 @@ for (let i = 0; i < document.querySelectorAll(".drum").length; i++){
         console.log(buttonInnerHtml);
         makeSound(buttonInnerHtml);
         buttonAnimation(buttonInnerHtml);
-        
-
-
-        
     });
 }
 
-/*
-tipkovnica
-*/ 
+
 
 document.addEventListener("keydown", function (event) {
 
