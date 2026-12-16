@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prijava na izlet</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <h1>Prijava na stru&ccaron;ni izlet</h1>
+    <p>Tehni&ccaron;ka &scaron;kola Slavonski Brod</p>
+  </header>
+
+  <main class="omotac">
+
+    <form class="obrazac" action="primljeno.html" method="get">
+
+      <fieldset class="grupa">
+        <p class="uputa">Upi&scaron;i podatke onako kako su navedeni u osobnoj iskaznici.</p>
+        <legend>Osobni podaci</legend>
+        <p class="polje">
+          <label for="ime">Ime i prezime</label>
+          <input type="text" id="ime" name="ime" required maxlength="40">
+        </p>
+        <p class="polje">
+          <label for="eposta">E-po&scaron;ta</label>
+          <input type="email" id="eposta" name="eposta" required>
+        </p>
+      </fieldset>
+
+      <fieldset class="grupa" disabled>
+        <legend>Podaci o dostavi ra&ccaron;una</legend>
+        <p class="polje">
+          <label for="adresa">Ulica i ku&cacute;ni broj</label>
+          <input type="text" id="adresa" name="adresa" required>
+        </p>
+        <p class="polje">
+          <label for="mjesto">Mjesto</label>
+          <input type="text" id="mjesto" name="mjesto" required>
+        </p>
+      </fieldset>
+
+      <div class="grupa">
+        <p class="naslovgrupe">Na&ccaron;in pla&cacute;anja</p>
+        <p class="izbor">
+          <input type="radio" id="pl1" name="placanje" value="gotovina" checked>
+          <label for="pl1">Gotovinom na dan polaska</label>
+        </p>
+        <p class="izbor">
+          <input type="radio" id="pl2" name="placanje" value="uplatnica">
+          <label for="pl2">Op&cacute;om uplatnicom</label>
+        </p>
+      </div>
+
+      <p class="polje">
+        <button type="submit" name="akcija" value="prijava">Po&scaron;alji prijavu</button>
+      </p>
+
+    </form>
+
+  </main>
+
+</body>
+</html>
