@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ZADATAK 11 - MINI TRGOVINA (FUNKCIJE VIŠEG REDA)
+     Datoteka: index.html  (mapa: 11_trgovina)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini trgovina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>🛒 Mini trgovina</h1>
+
+    <!-- Alati za pretraživanje, filtriranje i sortiranje -->
+    <section class="alati">
+      <input type="text" id="trazi" placeholder="Traži proizvod…">
+
+      <select id="kategorija">
+        <option value="sve">Sve kategorije</option>
+        <option value="hrana">Hrana</option>
+        <option value="pice">Piće</option>
+        <option value="tehnika">Tehnika</option>
+      </select>
+
+      <label>Maks. cijena:
+        <input type="number" id="maxCijena" min="0" placeholder="€">
+      </label>
+
+      <div class="sortiranje">
+        <button id="sortRastuce" class="gumb">Cijena ↑</button>
+        <button id="sortPadajuce" class="gumb">Cijena ↓</button>
+        <button id="sortNaziv" class="gumb">Naziv A–Z</button>
+      </div>
+    </section>
+
+    <div class="sadrzaj">
+      <!-- Popis proizvoda -->
+      <section>
+        <h2>Proizvodi</h2>
+        <div id="proizvodi" class="proizvodi"></div>
+      </section>
+
+      <!-- Košarica -->
+      <aside class="kosarica">
+        <h2>Košarica (<span id="brojArtikala">0</span>)</h2>
+        <ul id="kosarica"></ul>
+        <p class="ukupno">Ukupno: <strong id="ukupno">0.00 €</strong></p>
+        <!-- DODATNI IZAZOV: popust -->
+        <div class="popust">
+          <input type="text" id="kod" placeholder="Kod za popust">
+          <button id="gumbKod" class="gumb">Primijeni</button>
+        </div>
+        <p id="porukaKod" class="porukaKod"></p>
+        <button id="gumbPrazni" class="gumb crveni">Isprazni košaricu</button>
+      </aside>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ZADATAK 7 - ŠTOPERICA
+     Datoteka: index.html  (mapa: 7_stopwatch)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Štoperica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>⏱️ Štoperica</h1>
+
+    <!-- Prikaz vremena (min:sek.stotinke) -->
+    <div id="zaslon" class="zaslon">00:00.00</div>
+
+    <div class="gumbi">
+      <button id="gumbStart" class="gumb zeleni">Start</button>
+      <button id="gumbStop" class="gumb crveni">Stop</button>
+      <button id="gumbKrug" class="gumb">Krug</button>
+      <button id="gumbReset" class="gumb sivi">Reset</button>
+    </div>
+
+    <p class="upute">Tipkovnica: <strong>Razmak</strong> = Start/Stop, <strong>L</strong> = Krug, <strong>R</strong> = Reset</p>
+
+    <!-- Popis krugova -->
+    <ol id="krugovi" class="krugovi"></ol>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     VJEŽBA 3 (OBJEKTI) - AUTOMOBIL
+     Datoteka: index.html  (mapa: 14_objekt_automobil)
+     ============================================================ -->
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Objekt mobitel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="okvir">
+    <h1>Mobitel</h1>
+    <p>marka mobitela: <strong id="marka">Samsung Galaxy S21</strong></p>
+    <!-- Lampica statusa motora -->
+    <p class="status">stanje: <span id="motor" class="lampica ugasen">ugašen</span></p>
+
+    <!-- Brzina -->
+    <p>mobitel: <strong id="brzina">0</strong>trosnja baterije</p>
+    <div class="traka"><div id="trakaBrzina" class="punjenje"></div></div>
+
+    <!-- Gorivo -->
+    <p>kapacitet baterije: <strong id="gorivo">50</strong> %</p>
+    <div class="traka"><div id="trakaGorivo" class="punjenje gorivo"></div></div>
+
+    <!-- Poruka koju vraća metoda objekta -->
+    <p id="poruka" class="poruka"></p>
+
+    <!-- Svaki gumb poziva jednu metodu objekta -->
+    <div class="gumbi">
+      <button id="gumbUpali" class="gumb zeleni">Upali mobitel</button>
+      <button id="gumbUgasi" class="gumb crveni">Ugasi mobitel</button>
+      <button id="gumbUbrzaj" class="gumb">povisi radnju mobitela +20</button>
+      <button id="gumbUspori" class="gumb">smanji radnju mobitela −20</button>
+      <button id="gumbNatoci" class="gumb zuti">puni mobitel +10 %</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

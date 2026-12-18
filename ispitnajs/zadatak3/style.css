@@ -1,0 +1,64 @@
+/* ============================================================
+   VJEŽBA 3 - style.css
+   ============================================================ */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #e5e7eb;
+  color: #222;
+}
+
+.okvir {
+  width: 460px;
+  max-width: 95%;
+  padding: 28px;
+  text-align: center;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Lampica motora */
+.lampica { padding: 3px 12px; color: #fff; border-radius: 12px; font-weight: bold; }
+.lampica.upaljen { background: #16a34a; }
+.lampica.ugasen  { background: #6b7280; }
+
+/* Trake (širina "punjenja" mijenja se iz JavaScripta u %) */
+.traka {
+  height: 22px;
+  background: #e5e7eb;
+  border-radius: 11px;
+  overflow: hidden;
+}
+.punjenje {
+  height: 100%;
+  width: 0;
+  background: #3b82f6;
+  transition: width 0.3s;
+}
+.punjenje.gorivo { background: #f59e0b; }
+.punjenje.malo   { background: #dc2626; }  /* gorivo ispod 15 L */
+
+.poruka { min-height: 26px; font-weight: bold; color: #dc2626; }
+.poruka.uspjeh { color: #16a34a; }
+
+.gumbi { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.gumb {
+  padding: 10px 14px;
+  font-size: 15px;
+  color: #fff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gumb.zeleni { background: #16a34a; }
+.gumb.crveni { background: #dc2626; }
+.gumb.zuti   { background: #d97706; }
+.gumb:hover  { filter: brightness(1.15); }
