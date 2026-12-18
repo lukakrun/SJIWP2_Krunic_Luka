@@ -1,0 +1,5 @@
+body { font-family: Arial; padding: 25px; text-align: center; }
+.semafor { background: #222; width: 90px; padding: 12px; margin: 20px auto; border-radius: 18px; }
+.svjetlo { width: 60px; height: 60px; margin: 9px auto; border-radius: 50%; background: #555; }
+button { padding: 10px 16px; margin: 5px; }
+.on-red { background: red; } .on-yellow { background: yellow; } .on-green { background: limegreen; }
